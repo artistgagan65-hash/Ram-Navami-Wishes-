@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ram Navami Wishing Script</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #ff9933; /* भगवा रंग */
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 450px;
+            margin: auto;
+            background: #fff;
+            min-height: 100vh;
+            box-shadow: 0 0 15px rgba(0,0,0,0.5);
+            position: relative;
+            padding-bottom: 30px;
+            overflow: hidden;
+        }
+        .marquee-text {
+            background-color: #cc0000;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            padding: 8px;
+            border-bottom: 3px solid #ffcc00;
+        }
+        
+        /* नाम का एनीमेशन */
+        .name-box {
+            font-size: 35px;
+            font-weight: 900;
+            margin-top: 15px;
+            text-transform: uppercase;
+            animation: zoomColor 1.5s infinite alternate;
+        }
+        @keyframes zoomColor {
+            0% { transform: scale(1); color: #cc0000; text-shadow: 0 0 5px #ffcc00; }
+            50% { transform: scale(1.1); color: #ff6600; text-shadow: 0 0 15px #ffcc00; }
+            100% { transform: scale(1); color: #e60000; text-shadow: 0 0 5px #ffcc00; }
+        }
+
+        .greeting {
+            font-size: 20px;
+            color: #333;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        /* आपकी फोटो का एनीमेशन और स्टाइल */
+        .main-img {
+            width: 90%;
+            max-width: 380px;
+            border-radius: 15px;
+            margin-top: 15px;
+            border: 4px solid #ffcc00;
+            box-shadow: 0 0 15px #cc0000;
+            animation: floatGlow 3s ease-in-out infinite;
+        }
+        @keyframes floatGlow {
+            0% { transform: translateY(0px); box-shadow: 0 0 10px #ff9933; }
+            50% { transform: translateY(-10px); box-shadow: 0 0 25px #cc0000; }
+            100% { transform: translateY(0px); box-shadow: 0 0 10px #ff9933; }
+        }
+
+        /* INVISIBLE ADS (Ads की जगह जो किसी को नहीं दिखेगी) */
+        .ad-slot {
+            width: 100%;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+            display: block;
+        }
+
+        /* इनपुट और बटन का डिज़ाइन */
+        .input-box {
+            margin-top: 20px;
+            padding: 10px;
+            position: relative;
+            z-index: 10; 
+        }
+        input[type="text"] {
+            width: 80%;
+            padding: 12px;
+            font-size: 18px;
+            border: 2px solid #ff9933;
+            border-radius: 25px;
+            outline: none;
+            text-align: center;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+        
+        .share-btn {
+            background-color: #25D366;
+            color: white;
+            border: none;
+            padding: 14px 25px;
+            font-size: 20px;
+            font-weight: bold;
+            border-radius: 25px;
+            margin-top: 15px;
+            cursor: pointer;
+            width: 85%;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+            animation: shake 1.5s infinite;
+        }
+        @keyframes shake {
+            0% { transform: rotate(0deg); }
+            10% { transform: rotate(-3deg); }
+            20% { transform: rotate(3deg); }
+            30% { transform: rotate(0deg); }
+            100% { transform: rotate(0deg); }
+        }
+
+        /* फूल गिरने का एनीमेशन */
+        .flower {
+            position: absolute;
+            top: -10vh;
+            font-size: 24px;
+            z-index: 5;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+        @keyframes fall {
+            to { transform: translateY(110vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="marquee-text">
+        <marquee scrollamount="5">🚩 जय श्री राम - आप सभी को राम नवमी की बहुत-बहुत शुभकामनाएँ 🚩</marquee>
+    </div>
+
+    <script>
+  atOptions = {
+    'key' : 'c215f3dbb617350a0c5b7f9b3c14f228',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/c215f3dbb617350a0c5b7f9b3c14f228/invoke.js"></script>
+
+    <p style="font-size: 18px; color: #555; font-weight: bold;">किसी ने आपके लिए कुछ भेजा है 👇</p>
+    
+    <!-- User का नाम -->
+    <div class="name-box" id="showName">TUMHARA NAAM</div>
+
+    <div class="greeting">की तरफ से आपको और आपके परिवार को</div>
+    
+    <h2 style="color: #ff9933; font-size: 32px; margin: 10px 0; text-shadow: 1px 1px 2px #000;">राम नवमी</h2>
+    <h3 style="color: #cc0000; margin: 0; font-size: 24px;">की हार्दिक शुभकामनाएँ! 🏹</h3>
+
+    <!-- ========================================== -->
+    <!-- 👇 यहाँ नीचे अपनी फोटो का लिंक पेस्ट करें 👇 -->
+    <!-- ========================================== -->
+    
+    <img src="https://i.postimg.cc/25z8FSg2/IMG-20260317-101956.jpg" alt="Jai Shri Ram" class="main-img">
+    
+    <!-- ========================================== -->
+
+    <script>
+  atOptions = {
+    'key' : 'c215f3dbb617350a0c5b7f9b3c14f228',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/c215f3dbb617350a0c5b7f9b3c14f228/invoke.js"></script>
+
+    <p style="color: #d32f2f; font-size: 18px; padding: 0 15px; font-weight: bold; line-height: 1.5;">
+        राम जिनका नाम है, अयोध्या जिनका धाम है,<br>
+        ऐसे रघुनंदन को, हमारा प्रणाम है।<br>
+        <span style="font-size: 22px; color: #ff6600;">🚩 जय श्री राम 🚩</span>
+    </p>
+
+    <!-- AD SLOT 3 -->
+    <div class="ad-slot">
+        <script>
+  atOptions = {
+    'key' : 'c215f3dbb617350a0c5b7f9b3c14f228',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script src="https://www.highperformanceformat.com/c215f3dbb617350a0c5b7f9b3c14f228/invoke.js"></script>
+    </div>
+
+    <!-- नाम लिखने का फॉर्म -->
+    <div class="input-box" id="inputSection">
+        <input type="text" id="nameInput" placeholder="👉 यहाँ अपना नाम लिखें..." required>
+        <button class="share-btn" onclick="shareWhatsApp()">
+            📲 WhatsApp पर शेयर करें
+        </button>
+    </div>
+
+</div>
+
+<script>
+    // URL से नाम निकालना
+    const urlParams = new URLSearchParams(window.location.search);
+    let userName = urlParams.get('n');
+
+    if (userName) {
+        document.getElementById('showName').innerText = userName;
+    } else {
+        document.getElementById('showName').innerText = "TUMHARA NAAM";
+    }
+
+    // WhatsApp शेयर बटन
+    function shareWhatsApp() {
+        let inputName = document.getElementById('nameInput').value.trim();
+        
+        if(inputName === "") {
+            alert("कृपया पहले अपना नाम लिखें!");
+            return;
+        }
+
+        let currentUrl = window.location.origin + window.location.pathname;
+        let shareUrl = currentUrl + "?n=" + encodeURIComponent(inputName);
+        
+        let shareText = `*${inputName}* ने आपके लिए कुछ बहुत ही सुंदर भेजा है! 🚩\n\nजल्दी इस नीले लिंक पर क्लिक करके देखें 👇\n\n${shareUrl}`;
+        
+        window.location.href = "whatsapp://send?text=" + encodeURIComponent(shareText);
+    }
+
+    // फूल और झंडे गिरने का इफ़ेक्ट
+    function createFlower() {
+        const flower = document.createElement('div');
+        const items = ['🌸', '🌺', '🚩', '✨']; 
+        flower.innerHTML = items[Math.floor(Math.random() * items.length)];
+        flower.classList.add('flower');
+        
+        flower.style.left = Math.random() * 100 + 'vw';
+        flower.style.animationDuration = Math.random() * 3 + 3 + 's';
+        
+        document.querySelector('.container').appendChild(flower);
+        
+        setTimeout(() => {
+            flower.remove();
+        }, 6000);
+    }
+
+    // हर 400ms में नया फूल
+    setInterval(createFlower, 400);
+
+</script>
+
+</body>
+</html>
